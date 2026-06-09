@@ -7,4 +7,4 @@ const SUPABASE_KEY = envFile.match(/NEXT_PUBLIC_SUPABASE_ANON_KEY=(.*)/)[1];
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 const { data, error } = await supabase.from('articles').select('*').limit(1);
-console.log(data ? Object.keys(data[0]) : error);
+console.log(data && data.length > 0 ? Object.keys(data[0]) : (error || "No data in articles table"));

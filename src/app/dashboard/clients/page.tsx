@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Inbox, Archive, MoreHorizontal, Loader2 } from "lucide-react";
 import { createClient } from "@/utils/supabase/client";
+import { EmptyState } from "@/components/empty-state";
 
 interface ContactMessage {
   id: string;
@@ -118,10 +119,15 @@ export default function ClientsPage() {
             <p className="text-sm">Cargando mensajes...</p>
           </div>
         ) : messages.length === 0 ? (
-          <div className="flex-1 flex flex-col items-center justify-center text-muted-foreground">
-            <Inbox className="w-12 h-12 mb-4 opacity-20" />
-            <p>No hay mensajes {activeTab === "archived" ? "archivados" : "nuevos"}</p>
-          </div>
+          <EmptyState
+            icon={Inbox}
+            title={activeTab === "archived" ? "No hay mensajes archivados" : "No hay mensajes nuevos"}
+            description={
+              activeTab === "archived"
+                ? "Los mensajes que archives desde la bandeja principal aparecerán organizados en esta pestaña."
+                : "Todos los correos y prospectos de contacto recibidos desde el sitio web se listarán aquí en tiempo real."
+            }
+          />
         ) : (
           <div className="overflow-x-auto h-full">
             <table className="w-full text-left text-sm whitespace-nowrap">

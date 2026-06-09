@@ -1,31 +1,5 @@
 # DESIGN — Master Control
 
-```
-                                ▄
-█▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█
-█░░█ █░░█ █▀▀▀ █░░█ █░░░ █░░█ █░░█ █▀▀▀
-▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀  ▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-
-
-
-
-
-
-
-
-                                                      ▄
-                     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▄ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-                     ▀  ▀ ▀  ▀ ▀▀▀▀ ▀  ▀ ▀    ▀  ▀ ▀  ▀ ▀▀▀▀
-                     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-
-
-   ┃
-   ┃  hola,
-   ┃
-   ┃  Build · Big Pickle OpenCode Zen
-   ╹▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-                                                   tab agents  ctrl+p commands
-```
 
 **Build · Big Pickle OpenCode Zen**
 
@@ -38,23 +12,23 @@
 
 ```
 ---tokens
-colors.background.light: "#f0f0f0ff"
-colors.background.dark: "#101012"
-colors.foreground.light: "#0f172a"
-colors.foreground.dark: "#f8fafc"
-colors.primary.light: "#3b82f6"
-colors.primary.dark: "#60a5fa"
-colors.secondary.light: "#8b5cf6"
-colors.secondary.dark: "#a78bfa"
-colors.accent.light: "#f59e0b"
-colors.accent.dark: "#fbbf24"
-colors.muted.light: "#94a3b8"
-colors.muted.dark: "#64748b"
+colors.background.light: "#F2F4F6"
+colors.background.dark: "#0D0F12"
+colors.foreground.light: "#1A1F23"
+colors.foreground.dark: "#F2F4F6"
+colors.primary.light: "#0F2A2E"
+colors.primary.dark: "#B7CEC7"
+colors.secondary.light: "#3A464D"
+colors.secondary.dark: "#8A9299"
+colors.accent.light: "#B7CEC7"
+colors.accent.dark: "#DDE3E6"
+colors.muted.light: "#8A9299"
+colors.muted.dark: "#8A9299"
 colors.surface.light: "#ffffff"
-colors.surface.dark: "#181A1E"
-colors.border.light: "#e2e8f0"
-colors.border.dark: "#303031"
-fonts.sans: "Sora, system-ui, sans-serif"
+colors.surface.dark: "#14171C"
+colors.border.light: "#DDE3E6"
+colors.border.dark: "#1C2126"
+fonts.sans: "Sansation, system-ui, sans-serif"
 fonts.mono: "Geist Mono, Fira Code, monospace"
 spacing.xs: "0.25rem"
 spacing.sm: "0.5rem"
@@ -86,20 +60,20 @@ animations.slow: "500ms"
 
 | Variable   | Light      | Dark       | Uso              |
 |------------|------------|------------|------------------|
-| background | `#f8fafc`  | `#020617`  | Fondo página     |
-| foreground | `#0f172a`  | `#f8fafc`  | Texto principal  |
-| surface    | `#ffffff`  | `#1e293b`  | Tarjetas         |
-| border     | `#e2e8f0`  | `#334155`  | Bordes           |
-| primary    | `#3b82f6`  | `#60a5fa`  | Acción principal |
-| secondary  | `#8b5cf6`  | `#a78bfa`  | Acción secundaria|
-| accent     | `#f59e0b`  | `#fbbf24`  | Énfasis          |
-| muted      | `#94a3b8`  | `#64748b`  | Texto secundario |
+| background | `#F2F4F6`  | `#0D0F12`  | Fondo página     |
+| foreground | `#1A1F23`  | `#F2F4F6`  | Texto principal  |
+| surface    | `#ffffff`  | `#14171C`  | Tarjetas         |
+| border     | `#DDE3E6`  | `#1C2126`  | Bordes           |
+| primary    | `#0F2A2E`  | `#B7CEC7`  | Acción principal |
+| secondary  | `#3A464D`  | `#8A9299`  | Acción secundaria|
+| accent     | `#B7CEC7`  | `#DDE3E6`  | Énfasis          |
+| muted      | `#8A9299`  | `#8A9299`  | Texto secundario |
 
 ## Tipografía
 
 | Rol   | Font Stack                          |
 |-------|-------------------------------------|
-| Sans  | `Sora, system-ui, sans-serif`       |
+| Sans  | `Sansation, system-ui, sans-serif`       |
 | Mono  | `Geist Mono, Fira Code, monospace`  |
 
 ## Espaciado

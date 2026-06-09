@@ -6,9 +6,21 @@ export async function updateSession(request: NextRequest) {
     request,
   })
 
+  const url = request.cookies.get('supabase_url')?.value || process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const anonKey = request.cookies.get('supabase_anon_key')?.value || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+  if (!url || !anonKey) {
+    if (request.nextUrl.pathname.startsWith('/dashboard')) {
+      const redirectUrl = request.nextUrl.clone()
+      redirectUrl.pathname = '/login'
+      return NextResponse.redirect(redirectUrl)
+    }
+    return supabaseResponse
+  }
+
   const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    url,
+    anonKey,
     {
       cookies: {
         getAll() {

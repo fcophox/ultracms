@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Login | fcoPhox CMS",
+  title: "Login | UltraCMS",
   description: "Sign in to your account",
 };
 

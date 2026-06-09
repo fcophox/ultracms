@@ -57,9 +57,9 @@ export default async function ArticlesPage() {
       {!articles || articles.length === 0 ? (
         <EmptyState 
           icon={FileText}
-          title="No articles yet"
-          description="You haven't published any articles. Create your first article to share your knowledge with the world."
-          actionLabel="Create Article"
+          title="No hay artículos creados"
+          description="Aún no has publicado ningún artículo. Crea tu primer artículo para empezar a cargar contenido en tu web."
+          actionLabel="Crear mi primer artículo"
           actionHref="/dashboard/articles/new"
         />
       ) : (

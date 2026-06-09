@@ -47,7 +47,7 @@ export async function POST(request: Request) {
 
     const { data: emailData, error: emailError } = await resend.emails.send({
       from: "Web <onboarding@resend.dev>",
-      to: [process.env.CONTACT_EMAIL || "fcojhormazabalh@gmail.com"],
+      to: [process.env.CONTACT_EMAIL || "admin@ultracms.com"],
       subject: `[Web] ${subject} - ${name}`,
       text: `Nombre: ${name}\nEmail: ${email}\nTipo: ${messageType}\n\nMensaje:\n${message}`,
     });
